@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Downloads\\KPL_MOD4_SE-48_01_103022430015_FND\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{51BA9D30-1804-4156-8EE8-B2EB7B2423B9}|KPL_MOD4_SE-48_01_103022430015_FND\\KPL_MOD4_SE-48_01_103022430015_FND.csproj|e:\\downloads\\kpl_mod4_se-48_01_103022430015_fnd\\kpl_mod4_se-48_01_103022430015_fnd\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51BA9D30-1804-4156-8EE8-B2EB7B2423B9}|KPL_MOD4_SE-48_01_103022430015_FND\\KPL_MOD4_SE-48_01_103022430015_FND.csproj|solutionrelative:kpl_mod4_se-48_01_103022430015_fnd\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Downloads\\KPL_MOD4_SE-48_01_103022430015_FND\\KPL_MOD4_SE-48_01_103022430015_FND\\Program.cs",
+              "RelativeDocumentMoniker": "KPL_MOD4_SE-48_01_103022430015_FND\\Program.cs",
+              "ToolTip": "E:\\Downloads\\KPL_MOD4_SE-48_01_103022430015_FND\\KPL_MOD4_SE-48_01_103022430015_FND\\Program.cs",
+              "RelativeToolTip": "KPL_MOD4_SE-48_01_103022430015_FND\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T07:32:14.64Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
